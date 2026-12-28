@@ -43,8 +43,9 @@ Real-world security findings tested and validated with REDHEX:
 - **Cloudflare WARP** — Reported vulnerability accepted by Cloudflare.
 - **SFIC Portal (Gujarat Government)** — Identified vulnerability recognized by **CERT-In**, with confirmation that the issue was fixed.
 - **Additional Major Organizations** — Multiple vulnerabilities across major companies responsibly reported, acknowledged, and remediated.
+- **Broad Assessment Coverage** — `140+` authorized security assessments spanning web/API applications, mobile apps, enterprise bug bounty programs, and deep binary/source security research on widely deployed VPN and SSH software.
 
-*(Specific vulnerability details are intentionally omitted out of respect for responsible disclosure.)*
+*(Specific target names and vulnerability details are intentionally omitted out of respect for responsible disclosure.)*
 
 ## Contact
 
