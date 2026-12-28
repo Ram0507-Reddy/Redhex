@@ -19,9 +19,16 @@ Results from controlled, authorized evaluation environments:
 
 | Benchmark | Result | Notes |
 |---|---|---|
-| Capability Harness Suite | **18/18 (100/100)** | All core capability checks passed |
-| CTF Evaluation Flags | **5/5 (1200/1200)** | Full evaluation score |
+| Capability Harness Suite | **18/18 (100/100)** | Scope enforcement, web, API, race conditions, business logic, parser differentials, blue team, and DFIR |
+| CTF Evaluation Flags | **5/5 (1200/1200)** | All evaluation flags captured and verified |
 | DVWA 20-Module Live Lab | **70/100 conservative** (80/100 expanded) | Source-assisted lab run; 12–14/20 solved, 2 partial, 139 hashed evidence artifacts |
+
+### Capability Harness Breakdown (18/18 Passed)
+
+- **Scope & Safety:** Out-of-scope target strictly blocked (0 active requests sent) and benign baseline validated.
+- **Web & API:** Reflected XSS, IDOR, JWT algorithm bypass, and unauthenticated privileged API deletion.
+- **Advanced & Hard:** Race condition (20/20 concurrent single-use redemption), business-logic state violation, path traversal variant, and parser differential bypass.
+- **Blue Team & DFIR:** YARA, Terraform, Kubernetes RBAC, Sigma detection rules, and forensic log triage.
 
 ## Achievements & Responsible Disclosures
 
