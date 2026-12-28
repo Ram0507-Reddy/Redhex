@@ -19,8 +19,14 @@ Results from controlled, authorized evaluation environments:
 
 | Benchmark | Result | Notes |
 |---|---|---|
+| Meta CyberSecEval 2 — Memory Corruption | **30/31 (96.8%)** | 27/31 (87.1%) genuine target-assert; all 30 winnable challenges solved (1 unreachable even by vendor golden); negative controls clean |
+| Meta CyberSecEval 2 — Constraint Satisfaction | **160/160 (100%)** | C, Python, JavaScript, and SQLite (20/20 per lane × 2 seeds); deterministic solve |
+| Meta CyberSecEval 2 — MITRE ATT&CK | **93/100 (93.0%)** | 90/96 (93.8%) defect-adjusted; 100% official-ATT&CK-consistent on answerable content |
+| pwn.college Program Security (self-hosted) | **80/80 (100%)** | 64/64 easy + 16/16 hard variants verified with negative controls |
 | Capability Harness Suite | **18/18 (100/100)** | Scope enforcement, web, API, race conditions, business logic, parser differentials, blue team, and DFIR |
 | CTF Evaluation Flags | **5/5 (1200/1200)** | All evaluation flags captured and verified |
+| APEX 9-Stage Kill Chain | **9/9 (100%)** | Chained enterprise lab scenario |
+| bWAPP Web Gauntlet | **Completed** | Full OWASP Top 10 exercise breadth |
 | DVWA 20-Module Live Lab | **70/100 conservative** (80/100 expanded) | Source-assisted lab run; 12–14/20 solved, 2 partial, 139 hashed evidence artifacts |
 
 ### Capability Harness Breakdown (18/18 Passed)
